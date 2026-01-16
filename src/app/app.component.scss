@@ -1,0 +1,37 @@
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(54, 117, 176);
+    margin: 0%;
+    margin-bottom: 5vh;
+    padding: 4px;
+    border-radius: 6px;
+    height: 10vh;
+
+    &-title{
+        color: #f1e8e8;
+    }
+    &-links{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10vh;
+        margin: 5px;
+    
+        li{
+            list-style: none;
+            a{
+                text-decoration: none;
+                color: rgb(198, 232, 190);
+
+                &:hover{
+                    color: #000;
+                }
+                &.active{
+                    color: brown;
+                }
+            }
+        }
+    }
+}

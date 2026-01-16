@@ -1,0 +1,25 @@
+.about-card {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+
+  h2 {
+    color: #007bff;
+    margin-bottom: 1rem;
+    font-weight: 600;
+  }
+
+  p {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+
+    br {
+      margin-bottom: 0.5rem;
+    }
+  }
+}
